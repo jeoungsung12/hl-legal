@@ -1,0 +1,31 @@
+/* 등불고지 약관류. 밝으면 수첩 종이, 어두우면 밤. 색은 redesign/화면디자인.md 5장 */
+:root { --bg:#EADFC3; --ink:#211E1C; --sub:#5A5143; --link:#214D8A; --line:#B9AB87; --th:#DDD0AE; --mark:#F0C04E; --red:#B02A1B; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#09131b; --ink:#F2ECDB; --sub:#BDB9AB; --link:#81B0E1; --line:#33424d; --th:#13212c; --mark:#7A5A12; --red:#E04632; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); word-break: keep-all; overflow-wrap: anywhere;
+       font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 72px; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+h1 { font-size: 30px; line-height: 1.3; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 4px solid var(--red); }
+h2 { font-size: 20px; line-height: 1.4; margin: 44px 0 12px; }
+h3 { font-size: 16px; margin: 24px 0 8px; }
+.meta { margin: 0 0 28px; font-size: 14px; color: var(--sub); }
+.nav { font-size: 15px; color: var(--sub); margin-bottom: 24px; }
+p { margin: 0 0 14px; }
+ul, ol { margin: 0 0 14px; padding-left: 22px; }
+li { margin: 6px 0; }
+.table-wrap { overflow-x: auto; margin: 12px 0 16px; }
+table { overflow-wrap: break-word; border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--th); font-weight: 600; }
+.todo { background: var(--mark); color: var(--ink); padding: 0 4px; }
+.note { font-size: 14px; color: var(--sub); }
+.lang { margin: 0 0 24px; font-size: 15px; color: var(--sub); }
+.lang strong { color: var(--ink); font-weight: 600; }
+.links { list-style: none; padding: 0; margin: 0 0 24px; }
+.links li { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+.section-label { font-size: 14px; color: var(--sub); margin: 32px 0 8px; }
