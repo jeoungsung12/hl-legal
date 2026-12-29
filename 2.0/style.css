@@ -29,3 +29,5 @@ th { background: var(--th); font-weight: 600; }
 .links { list-style: none; padding: 0; margin: 0 0 24px; }
 .links li { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
 .section-label { font-size: 14px; color: var(--sub); margin: 32px 0 8px; }
+
+:lang(ja) body, body:lang(ja) { word-break: normal; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; }

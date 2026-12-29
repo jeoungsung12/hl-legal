@@ -8,7 +8,7 @@
 </head>
 <body>
 <main>
-<p class="lang"><strong>English</strong> | <a href="./" lang="ko">한국어</a></p>
+<p class="lang"><strong>English</strong> | <a href="./" lang="ko">한국어</a> | <a href="ja.html" lang="ja">日本語</a></p>
 <p class="nav"><a href="../terms/en.html">Terms of Service</a> · <a href="../delete/en.html">Account Deletion</a></p>
 <h1>Privacy Policy</h1>
 <p class="meta">Effective date: release date of version 2.0 · Applies to: the mobile game Lantern Hill (from version 2.0, the "Game") and its earlier version Haeryeong: Last Light (1.0.x)</p>
@@ -48,8 +48,8 @@
 <tr><td>Linked account</td><td>Unique Apple or Google account identifier, email address (if provided; a relay address if you use Apple's "Hide My Email"), Google account name and profile picture address (if provided), in-service account identifier, IP address and connection environment information at sign-in</td><td>Received from Apple or Google when you link an account, or generated automatically during sign-in</td></tr>
 <tr><td>Game progress (if an account is linked)</td><td>Furthest night reached, number of people who got aboard, keepsakes found and searches left, the run in progress (cards chosen, weapon, ammunition, etc.), number of times you fell, whether you have seen the first story and tips, time of last save</td><td>Generated automatically while you play</td></tr>
 <tr><td>Versus connection</td><td>Epic Online Services Product User ID (an anonymous number for this device), device identifier, IP address, connection status, room information (room number, the code used to invite friends, number of people, app version), your nickname, positions and shots during play</td><td>The Product User ID and device identifier are created when you first tap "Find a match" or "With friends" in Versus. The rest is passed automatically while you are connected, and what happens in play is not stored</td></tr>
-<tr><td>Report (Versus, if an account is linked)</td><td>In-service account identifier of the person reporting, the other player's Product User ID and name, a mark that it came from Versus, app version, time of the report</td><td>When you tap "Report" after a Versus match</td></tr>
-<tr><td>Leaderboard (iOS, if you open it)</td><td>Your Endless Nights record (nights held and score)</td><td>Sent to Apple's Game Center when you open the Game Center leaderboard, and again for new records while you keep using the app. Not stored on the Operator's server</td></tr>
+<tr><td>Report (Versus and rankings, if an account is linked)</td><td>In-service account identifier of the person reporting, the other player's Product User ID (in the rankings, their in-service account identifier) and name, whether it came from Versus or the rankings, app version, time of the report</td><td>When you tap "Report" after a Versus match or in the rankings</td></tr>
+<tr><td>Endless Nights rankings (iOS, if an account is linked)</td><td>Your nickname, nights held and time fought, when the run started and when each night was cleared (server time), in-service account identifier</td><td>Generated automatically while a user with a linked account plays Endless Nights</td></tr>
 <tr><td>Advertising</td><td>Advertising identifier (on iOS, the IDFA only if you allow tracking; on Android, the Advertising ID), device information, IP address, ad viewing records</td><td>Collected by the ad SDK when it prepares and shows ads</td></tr>
 <tr><td>Opening the app (guests included)</td><td>IP address</td><td>Passed to the server automatically when the minimum version and notices are read. The Operator does not store it separately</td></tr>
 <tr><td>App verification (guests included)</td><td>Apple's or Google's result on whether the device and the app are genuine, and the IP address at that time</td><td>Passed automatically through Apple App Attest or Google Play Integrity when connecting to the server. The Operator does not store the result separately</td></tr>
@@ -63,6 +63,7 @@
   <li>Strangers matched through "Find a match" are always connected through Epic Online Services relay servers, so they cannot see each other's IP address.</li>
   <li>People who meet by code under "With friends" may be connected directly from device to device, in which case your IP address may be passed to the other person's device.</li>
   <li>On iPhone, the nickname you typed is visible to people in the same room. On Android, which has no account screen, a name drawn from the app's word list (for example, Pier Private 27) is shown. Versus has no chat, voice chat or leaderboard. You can tell the Operator about another player with "Report", or block them with "Don't match again".</li>
+  <li>If you link an account, your Endless Nights record appears in the rankings with your nickname, nights held and time fought, visible to other signed-in users. Guest records are not ranked. The Operator may remove records that were tampered with.</li>
 </ul>
 <p class="note">Settings such as volume, button size and language are saved on the device only, even if you link an account. Your "Don't match again" list and your answer that you are 14 or older in Versus are also saved on the device only. If you use your device's own backup feature, progress saved on the device may be included in that backup.</p>
 
@@ -71,6 +72,7 @@
   <li>Account information and game progress on the server are kept <strong>until you delete your account</strong>, and are deleted immediately when you do.</li>
   <li>Your nickname is kept until you delete your account (guests included). If you change it, the previous name is removed; it can be changed once every 30 days. Deleting the app alone does not remove the name from the server.</li>
   <li>A "Report" record is kept until the person who sent it deletes their account, and is deleted together with the account.</li>
+  <li>Your Endless Nights ranking record is kept until you delete your account, and is deleted together with it.</li>
   <li>What happens in a Versus match is not stored, and the room closes when the match ends.</li>
   <li>When you delete your account, the Versus connection number on this device is deleted. However, the app cannot delete the number that remains on Epic Online Services servers. The Operator has not been able to confirm how long Epic keeps that number.</li>
   <li>Google, which handles sign-in, keeps logged IP addresses for a few weeks and removes the authentication data of a deleted account, including from backups, within 180 days (<a href="https://firebase.google.com/support/privacy">Google's notice</a>).</li>
@@ -86,7 +88,7 @@
 <h2>5. Outsourcing of Processing</h2>
 <div class="table-wrap"><table>
 <tr><th>Processor</th><th>Outsourced tasks</th></tr>
-<tr><td>Google LLC (Firebase)</td><td>Sign-in (Authentication), storage of nicknames, game progress and "Report" records and delivery of the minimum version and notices (Firestore), error analysis (Crashlytics), blocking altered apps and automated access (App Check)</td></tr>
+<tr><td>Google LLC (Firebase)</td><td>Sign-in (Authentication), storage of nicknames, game progress, rankings and "Report" records and delivery of the minimum version and notices (Firestore), error analysis (Crashlytics), blocking altered apps and automated access (App Check)</td></tr>
 <tr><td>Unity Technologies (Unity LevelPlay (ironSource), Unity Ads)</td><td>Displaying rewarded ads and measuring ad performance</td></tr>
 <tr><td>Epic Games, Inc. (Epic Online Services)</td><td>Finding opponents and rooms, real-time connection and relay for Versus</td></tr>
 </table></div>
@@ -95,14 +97,14 @@
 <p>The processors above handle information on servers outside the Republic of Korea. Data is transmitted over the network when the user uses the relevant feature.</p>
 <div class="table-wrap"><table>
 <tr><th>Recipient (contact)</th><th>Country</th><th>Data</th><th>Purpose</th><th>Retention</th></tr>
-<tr><td>Google LLC (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>)</td><td>Sign-in, error analysis and app verification: United States. Storage of nicknames, game progress, "Report" records and notices: Seoul region (asia-northeast3), Republic of Korea</td><td>"Nickname", "Linked account", "Game progress", "Report", "Opening the app", "App verification" and "Error logs" in Section 2</td><td>Outsourced tasks in Section 5</td><td>Same as Section 3</td></tr>
+<tr><td>Google LLC (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>)</td><td>Sign-in, error analysis and app verification: United States. Storage of nicknames, game progress, rankings, "Report" records and notices: Seoul region (asia-northeast3), Republic of Korea</td><td>"Nickname", "Linked account", "Game progress", "Report", "Opening the app", "App verification" and "Error logs" in Section 2</td><td>Outsourced tasks in Section 5</td><td>Same as Section 3</td></tr>
 <tr><td>Unity Technologies (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com privacy</a>)</td><td>United States and others</td><td>"Advertising" in Section 2</td><td>Displaying and measuring ads</td><td>According to the processor's policy</td></tr>
 <tr><td>Epic Games, Inc. (<a href="https://www.epicgames.com/site/privacypolicy">epicgames.com privacy policy</a>)</td><td>United States and others</td><td>"Versus connection" in Section 2</td><td>Outsourced tasks in Section 5</td><td>According to the processor's policy. The exact period has not been confirmed (Section 3)</td></tr>
 </table></div>
 <p>If you do not link an account, no Apple or Google account information or game progress is transferred. On iPhone, your nickname and anonymous account identifier are transferred for guests as well. The IP address used when opening the app, the app verification result and error logs are transferred for guests as well. If you tap "Find a match" or "With friends" in Versus, the items under "Versus connection" are transferred; if you do not, they are not transferred. On iPhone, setting your nickname the first time needs a connection; after that, with the internet turned off, you can play everything except Versus matches with other people. Without linking an account, you can play the whole Game except Versus. Ad-related transfers can be reduced by limiting ad tracking in your device settings.</p>
 
 <h2>7. Relationship with Apple Inc. and Google LLC</h2>
-<p>When signing in, you authenticate directly on Apple's or Google's screen. The Operator does not receive your password. Processing of information in your Apple or Google account itself follows each company's policy. App installation is handled by the App Store and Google Play. The leaderboard is run by Apple's Game Center. The name shown there, and how long records are kept or how they are deleted, follow Apple's policy and your Game Center settings.</p>
+<p>When signing in, you authenticate directly on Apple's or Google's screen. The Operator does not receive your password. Processing of information in your Apple or Google account itself follows each company's policy. App installation is handled by the App Store and Google Play.</p>
 
 <h2>8. Destruction Procedure and Method</h2>
 <ul>
